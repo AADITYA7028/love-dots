@@ -1,6 +1,6 @@
 "use strict";
 // Settings you may want to change
-const MESSAGE = "Love You Shital";
+const MESSAGE = "Cutiee";
 const TYPING_SECONDS = 9;   // how long the first drawing takes
 const LOOP_SECONDS = 16;    // length of one seamless loop
 const FPS = 24;
